@@ -24,9 +24,9 @@ export default function DecksPage() {
   useDocumentTitle('My decks')
   const { decks, sessions, dispatch, storageError, saveError, resetStorage } = useDecks()
   const [query, setQuery] = useState('')
-  const [formDeck, setFormDeck] = useState(null) // null = closed, 'new' = create, deck = edit
+  const [formDeck, setFormDeck] = useState(null)
   const [deckToDelete, setDeckToDelete] = useState(null)
-  const [notice, setNotice] = useState(null) // { severity, text }
+  const [notice, setNotice] = useState(null)
 
   const search = query.trim().toLowerCase()
   const visibleDecks = decks.filter((deck) => deck.title.toLowerCase().includes(search))

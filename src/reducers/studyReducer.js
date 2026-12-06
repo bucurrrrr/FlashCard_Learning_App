@@ -1,7 +1,5 @@
-// State of one study session: the queue of cards, where we are, and the ratings so far.
 export function createStudyState(cards) {
   return {
-    // a copy of the cards, so editing the deck during a session does not change it
     queue: cards.map(({ id, front, back }) => ({ id, front, back })),
     index: 0,
     revealed: false,

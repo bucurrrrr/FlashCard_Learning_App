@@ -8,7 +8,6 @@ const OPTIONS = [
 ]
 
 export default function RatingButtons({ onRate }) {
-  // Keyboard shortcuts: 1, 2 and 3
   useEffect(() => {
     function handleKey(event) {
       if (event.repeat || event.ctrlKey || event.metaKey || event.altKey) return

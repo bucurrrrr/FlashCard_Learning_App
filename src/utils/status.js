@@ -1,4 +1,3 @@
-// Labels and colours for the status of a card.
 export const STATUS_LABELS = {
   new: 'New',
   needsPractice: 'Needs practice',

@@ -12,9 +12,6 @@ function read(key, initialValue, isValid) {
   }
 }
 
-// Reads a value from localStorage once and lets you save a new one.
-// If the stored data is corrupted, `error` is set and the initial value is used,
-// and nothing is overwritten until `reset` is called.
 export default function useLocalStorage(key, initialValue, isValid) {
   const [{ value, error }, setState] = useState(() => read(key, initialValue, isValid))
   const [saveError, setSaveError] = useState(null)
@@ -36,7 +33,6 @@ export default function useLocalStorage(key, initialValue, isValid) {
     try {
       window.localStorage.removeItem(key)
     } catch {
-      // nothing else to do, the next save will try again
     }
     setState({ value: initialValue, error: null })
   }, [key, initialValue])

@@ -17,7 +17,7 @@ export default function DeckCardsPage() {
   const { deck } = useOutletContext()
   const { dispatch } = useDecks()
   const [query, setQuery] = useState('')
-  const [formCard, setFormCard] = useState(null) // null = closed, 'new' = create, card = edit
+  const [formCard, setFormCard] = useState(null)
   const [cardToDelete, setCardToDelete] = useState(null)
   const [notice, setNotice] = useState(null)
 

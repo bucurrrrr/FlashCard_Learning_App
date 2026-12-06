@@ -4,7 +4,6 @@ import EditOutlinedIcon from '@mui/icons-material/EditOutlined'
 import DeleteOutlineIcon from '@mui/icons-material/DeleteOutlined'
 import PlayArrowIcon from '@mui/icons-material/PlayArrow'
 
-// Each deck gets a coloured top band, like the tabs of paper index cards.
 const BANDS = ['#ffb93b', '#7fdfdc', '#f4a6a0', '#c3b6f2']
 
 export default function DeckCard({ deck, colorIndex, lastScore, onEdit, onDelete }) {

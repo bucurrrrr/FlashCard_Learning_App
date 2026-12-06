@@ -18,7 +18,6 @@ export default function StudyCard({ card, revealed, onReveal }) {
           </Box>
         )}
 
-        {/* The answer is announced to screen readers when it appears */}
         <Box aria-live="polite">
           {revealed && (
             <>

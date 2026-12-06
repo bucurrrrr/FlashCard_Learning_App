@@ -1,4 +1,3 @@
-// Small helpers that build new decks and cards, so the reducer can stay pure.
 
 export function createId() {
   return crypto.randomUUID()

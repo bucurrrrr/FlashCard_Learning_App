@@ -2,8 +2,6 @@ import { createId } from './factories.js'
 
 const PRIORITY = { needsPractice: 0, new: 1, good: 2, easy: 3 }
 
-// Cards that need practice come first, then new cards, then the rest.
-// Array.sort is stable, so cards with the same status keep their deck order.
 export function buildQueue(cards, onlyNeedsPractice = false) {
   const chosen = onlyNeedsPractice ? cards.filter((card) => card.status === 'needsPractice') : cards
   return [...chosen].sort((a, b) => PRIORITY[a.status] - PRIORITY[b.status])

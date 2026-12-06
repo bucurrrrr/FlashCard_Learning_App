@@ -17,7 +17,6 @@ export default function DecksProvider({ children }) {
   )
   const [state, dispatch] = useReducer(decksReducer, saved)
 
-  // Save every change, except while corrupted data is waiting to be reset.
   useEffect(() => {
     if (!error) save(state)
   }, [state, error, save])

@@ -5,7 +5,6 @@ import StyleIcon from '@mui/icons-material/Style'
 export default function Layout() {
   return (
     <Box sx={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      {/* Lets keyboard users jump over the header; it only shows while focused */}
       <Box
         component="a"
         href="#main-content"

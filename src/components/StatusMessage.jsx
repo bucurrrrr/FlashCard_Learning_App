@@ -1,6 +1,5 @@
 import { Box, Stack, Typography } from '@mui/material'
 
-// Used for empty states ("No decks yet", "No results"): an icon, a message and optional actions.
 export default function StatusMessage({ icon, title, message, children }) {
   return (
     <Stack spacing={2} alignItems="center" textAlign="center" sx={{ py: 8, px: 2 }}>

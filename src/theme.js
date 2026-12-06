@@ -1,6 +1,5 @@
 import { createTheme } from '@mui/material/styles'
 
-// Graph paper: a fine grid every 24px and a slightly stronger one every 120px.
 const gridLine = 'rgba(74, 144, 196, 0.16)'
 const gridLineStrong = 'rgba(74, 144, 196, 0.28)'
 

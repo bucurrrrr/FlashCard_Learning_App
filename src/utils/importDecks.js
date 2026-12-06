@@ -20,8 +20,6 @@ function isValidDeck(deck) {
   )
 }
 
-// Turns the raw JSON into new decks with fresh ids. Decks whose title already
-// exists are skipped, so importing twice never duplicates or overwrites anything.
 export function prepareImport(rawDecks, existingDecks) {
   if (!Array.isArray(rawDecks) || !rawDecks.every(isValidDeck)) {
     throw new Error('The import file is not valid.')

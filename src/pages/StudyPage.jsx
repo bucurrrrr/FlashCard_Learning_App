@@ -11,7 +11,6 @@ import useDocumentTitle from '../hooks/useDocumentTitle.js'
 import useStudySession from '../hooks/useStudySession.js'
 import { buildQueue, buildSession } from '../utils/study.js'
 
-// Hides an element visually but keeps it available to screen readers.
 const visuallyHidden = {
   position: 'absolute',
   width: 1,
@@ -41,12 +40,10 @@ function StudySession({ deck, queue }) {
     }
   }
 
-  // After the last rating the session is over and we are on our way to the summary.
   if (!session.current) return null
 
   return (
     <Stack spacing={3} sx={{ width: '100%', maxWidth: 760, mx: 'auto' }}>
-      {/* Heading for screen readers; sighted users already see the deck title above */}
       <Typography variant="h2" component="h2" sx={visuallyHidden}>
         Study session
       </Typography>
@@ -79,6 +76,5 @@ export default function StudyPage() {
     )
   }
 
-  // The key restarts the session when switching between "all cards" and "missed cards".
   return <StudySession key={onlyMissed ? 'missed' : 'all'} deck={deck} queue={queue} />
 }

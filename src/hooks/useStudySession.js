@@ -11,7 +11,6 @@ export default function useStudySession(cards) {
     dispatch({ type: 'REVEAL' })
   }
 
-  // Returns the full list of ratings including this one, so the caller can finish the session.
   function rate(status) {
     dispatch({ type: 'RATE', status })
     return [...state.ratings, { cardId: current.id, status }]

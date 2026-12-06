@@ -19,7 +19,6 @@ function sideError(value, name) {
   return ''
 }
 
-// Create or edit a card. Pass `card` to edit, leave it out to create.
 export default function CardFormDialog({ card, onSubmit, onClose }) {
   const theme = useTheme()
   const fullScreen = useMediaQuery(theme.breakpoints.down('sm'))

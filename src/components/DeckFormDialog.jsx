@@ -14,7 +14,6 @@ import { useTheme } from '@mui/material/styles'
 export const TITLE_MAX = 60
 export const DESCRIPTION_MAX = 200
 
-// Create or edit a deck. Pass `deck` to edit, leave it out to create.
 export default function DeckFormDialog({ deck, onSubmit, onClose }) {
   const theme = useTheme()
   const fullScreen = useMediaQuery(theme.breakpoints.down('sm'))
