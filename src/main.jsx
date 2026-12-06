@@ -4,15 +4,18 @@ import { BrowserRouter } from 'react-router-dom'
 import { CssBaseline, ThemeProvider } from '@mui/material'
 import '@fontsource/oswald/500.css'
 import App from './App.jsx'
+import DecksProvider from './context/DecksProvider.jsx'
 import theme from './theme.js'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <BrowserRouter>
-        <App />
-      </BrowserRouter>
+      <DecksProvider>
+        <BrowserRouter>
+          <App />
+        </BrowserRouter>
+      </DecksProvider>
     </ThemeProvider>
   </StrictMode>,
 )
