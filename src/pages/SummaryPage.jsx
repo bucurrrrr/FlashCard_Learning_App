@@ -4,10 +4,13 @@ import BarChartIcon from '@mui/icons-material/BarChart'
 import SessionSummary from '../components/SessionSummary.jsx'
 import StatusMessage from '../components/StatusMessage.jsx'
 import useDecks from '../hooks/useDecks.js'
+import useDocumentTitle from '../hooks/useDocumentTitle.js'
 
 export default function SummaryPage() {
   const { deck } = useOutletContext()
   const { sessions } = useDecks()
+
+  useDocumentTitle(`Results for ${deck.title}`)
 
   const deckSessions = sessions.filter((s) => s.deckId === deck.id)
   const session = deckSessions[deckSessions.length - 1]

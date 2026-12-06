@@ -2,12 +2,15 @@ import { Link as RouterLink, Outlet, useParams } from 'react-router-dom'
 import { Button, Stack, Typography } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 import useDecks from '../hooks/useDecks.js'
+import useDocumentTitle from '../hooks/useDocumentTitle.js'
 import NotFoundPage from './NotFoundPage.jsx'
 
 export default function DeckLayout() {
   const { deckId } = useParams()
   const { decks } = useDecks()
   const deck = decks.find((d) => d.id === deckId)
+
+  useDocumentTitle(deck ? deck.title : 'Page not found')
 
   if (!deck) return <NotFoundPage />
 

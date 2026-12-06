@@ -11,6 +11,7 @@ import SearchField from '../components/SearchField.jsx'
 import StatusMessage from '../components/StatusMessage.jsx'
 import starterDecks from '../data/starterDecks.json'
 import useDecks from '../hooks/useDecks.js'
+import useDocumentTitle from '../hooks/useDocumentTitle.js'
 import { createDeck } from '../utils/factories.js'
 import { prepareImport } from '../utils/importDecks.js'
 
@@ -20,6 +21,7 @@ function lastScoreOf(sessions, deckId) {
 }
 
 export default function DecksPage() {
+  useDocumentTitle('My decks')
   const { decks, sessions, dispatch, storageError, saveError, resetStorage } = useDecks()
   const [query, setQuery] = useState('')
   const [formDeck, setFormDeck] = useState(null) // null = closed, 'new' = create, deck = edit

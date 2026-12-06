@@ -7,6 +7,7 @@ import RatingButtons from '../components/RatingButtons.jsx'
 import StatusMessage from '../components/StatusMessage.jsx'
 import StudyCard from '../components/StudyCard.jsx'
 import useDecks from '../hooks/useDecks.js'
+import useDocumentTitle from '../hooks/useDocumentTitle.js'
 import useStudySession from '../hooks/useStudySession.js'
 import { buildQueue, buildSession } from '../utils/study.js'
 
@@ -47,6 +48,8 @@ export default function StudyPage() {
   const [searchParams] = useSearchParams()
   const onlyMissed = searchParams.get('mode') === 'missed'
   const queue = buildQueue(deck.cards, onlyMissed)
+
+  useDocumentTitle(`Study ${deck.title}`)
 
   if (queue.length === 0) {
     return (
