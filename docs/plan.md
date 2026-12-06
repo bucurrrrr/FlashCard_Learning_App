@@ -91,4 +91,14 @@ Then I try to break it by doing things a user is not supposed to do: an empty de
 
 ## 11. Changes during development
 
+2026-12-06: No loading state at startup. localStorage is read instantly, so there is nothing to wait for. The error state for broken saved data stays.
+
+2026-12-06: One storage key instead of two, so decks and sessions are always saved together.
+
+2026-12-06: The study page uses reveal and rate, not the multiple choice from my sketch. Multiple choice would need wrong answers stored on every card.
+
+2026-12-06: A session is saved only when the last card is rated. If the user leaves halfway, no score is saved.
+
+2026-12-06: Added a skip link, a tab title for each page and a hidden heading on the study page for accessibility.
+
 ## 12. Completion evidence
