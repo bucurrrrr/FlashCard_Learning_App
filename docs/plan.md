@@ -102,3 +102,49 @@ Then I try to break it by doing things a user is not supposed to do: an empty de
 5. Extra accessibility details: a skip to content link, a different tab title for every page, and a hidden heading on the study page for screen readers.
 
 ## 12. Completion evidence
+
+### Desktop screenshots
+
+The decks page with the three starter decks after importing them:
+
+![Decks page](screenshots/desktop-decks-page.png)
+
+Creating a new deck, with the character counters under the fields:
+
+![New deck form](screenshots/desktop-new-deck-form.png)
+
+A new deck with no cards yet (empty state, and the Study button is disabled):
+
+![Empty deck](screenshots/desktop-empty-deck.png)
+
+The same deck after adding a card:
+
+![Deck with a card](screenshots/desktop-deck-with-card.png)
+
+The study page, first with only the question and then after revealing the answer:
+
+![Study question](screenshots/desktop-study-question.png)
+
+![Study answer](screenshots/desktop-study-answer.png)
+
+The summary after finishing the session:
+
+![Session summary](screenshots/desktop-session-summary.png)
+
+Back on the decks page, searching for "W" and the deck now showing its last score and the card that needs practice:
+
+![Search and last score](screenshots/desktop-search-and-score.png)
+
+### Plan vs result
+
+Must-have features: everything in the must-have list works. I can create, edit, delete and search decks and cards, study a deck with reveal and rating, see the summary, import the starter decks, and everything is saved in localStorage. The not-found page and the empty and error states are there too. The only thing I dropped was the loading state, because the data loads instantly (see section 11).
+
+Recent scores: the last 10 sessions of each deck are saved, but the app only shows the latest one (on the summary page and as "Last score" on the deck card). I did not build a list or chart of the older scores.
+
+Optional features: I did not do any of them (dark mode, export, shuffle). They were optional and I preferred to finish the main parts properly.
+
+Routes and structure: the routes, pages, components, reducers and hooks ended up very close to the plan. The deck page works as a parent route with the cards, study and summary pages inside it.
+
+Study page: it follows the plan (reveal, then rate) and not the multiple choice from my sketch.
+
+Testing: I tested the main journey by hand in the browser: importing decks, creating a deck and a card, searching, studying, finishing a session and checking the summary and the last score on the deck.
