@@ -91,14 +91,14 @@ Then I try to break it by doing things a user is not supposed to do: an empty de
 
 ## 11. Changes during development
 
-2026-12-06: No loading state at startup. localStorage is read instantly, so there is nothing to wait for. The error state for broken saved data stays.
+1. No separate loading state. I planned one for the start of the app, but localStorage is read instantly, so there was nothing to show. The error state for corrupted saved data is still there.
 
-2026-12-06: One storage key instead of two, so decks and sessions are always saved together.
+2. One storage key instead of two. Decks and sessions are saved together in a single key (flashcards.data), so they cannot get out of step.
 
-2026-12-06: The study page uses reveal and rate, not the multiple choice from my sketch. Multiple choice would need wrong answers stored on every card.
+3. Reveal and rate instead of multiple choice. My sketch showed four answer options on the study page, but I kept the plan's flow because multiple choice would need wrong answers stored on every card.
 
-2026-12-06: A session is saved only when the last card is rated. If the user leaves halfway, no score is saved.
+4. Sessions are saved only when finished. If the user leaves in the middle, the ratings already given stay on the cards, but no score is saved.
 
-2026-12-06: Added a skip link, a tab title for each page and a hidden heading on the study page for accessibility.
+5. Extra accessibility details: a skip to content link, a different tab title for every page, and a hidden heading on the study page for screen readers.
 
 ## 12. Completion evidence
