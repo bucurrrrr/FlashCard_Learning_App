@@ -1,5 +1,5 @@
 import { Link as RouterLink, useNavigate, useOutletContext, useSearchParams } from 'react-router-dom'
-import { Button, Stack } from '@mui/material'
+import { Button, Stack, Typography } from '@mui/material'
 import CelebrationIcon from '@mui/icons-material/Celebration'
 import StyleIcon from '@mui/icons-material/Style'
 import ProgressBar from '../components/ProgressBar.jsx'
@@ -10,6 +10,16 @@ import useDecks from '../hooks/useDecks.js'
 import useDocumentTitle from '../hooks/useDocumentTitle.js'
 import useStudySession from '../hooks/useStudySession.js'
 import { buildQueue, buildSession } from '../utils/study.js'
+
+// Hides an element visually but keeps it available to screen readers.
+const visuallyHidden = {
+  position: 'absolute',
+  width: 1,
+  height: 1,
+  overflow: 'hidden',
+  clip: 'rect(0 0 0 0)',
+  whiteSpace: 'nowrap',
+}
 
 function StudySession({ deck, queue }) {
   const { dispatch } = useDecks()
@@ -36,6 +46,10 @@ function StudySession({ deck, queue }) {
 
   return (
     <Stack spacing={3} sx={{ width: '100%', maxWidth: 760, mx: 'auto' }}>
+      {/* Heading for screen readers; sighted users already see the deck title above */}
+      <Typography variant="h2" component="h2" sx={visuallyHidden}>
+        Study session
+      </Typography>
       <ProgressBar position={session.position} total={session.total} />
       <StudyCard key={session.current.id} card={session.current} revealed={session.revealed} onReveal={session.reveal} />
       {session.revealed && <RatingButtons onRate={handleRate} />}
