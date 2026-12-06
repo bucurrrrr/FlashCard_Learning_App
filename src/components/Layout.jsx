@@ -44,8 +44,8 @@ export default function Layout() {
               textDecoration: 'none',
             }}
           >
-            <StyleIcon color="primary" sx={{ fontSize: 36 }} aria-hidden="true" />
-            <Typography variant="h2" component="span">
+            <StyleIcon color="primary" sx={{ fontSize: { xs: 28, sm: 36 } }} aria-hidden="true" />
+            <Typography variant="h2" component="span" sx={{ fontSize: { xs: '1.3rem', sm: '1.75rem' } }}>
               Flashy-Flashcard Learning
             </Typography>
           </Box>
