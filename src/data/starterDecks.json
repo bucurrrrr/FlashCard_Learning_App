@@ -1,0 +1,43 @@
+[
+  {
+    "title": "Spanish Basics",
+    "description": "Everyday words and phrases for beginners.",
+    "cards": [
+      { "front": "Hola", "back": "Hello" },
+      { "front": "Gracias", "back": "Thank you" },
+      { "front": "Por favor", "back": "Please" },
+      { "front": "Adiós", "back": "Goodbye" },
+      { "front": "¿Cómo estás?", "back": "How are you?" },
+      { "front": "Buenos días", "back": "Good morning" },
+      { "front": "Lo siento", "back": "I'm sorry" },
+      { "front": "¿Dónde está el baño?", "back": "Where is the bathroom?" }
+    ]
+  },
+  {
+    "title": "React Essentials",
+    "description": "Core ideas you need before building anything in React.",
+    "cards": [
+      { "front": "What is a component?", "back": "A reusable function that returns UI (JSX)." },
+      { "front": "What are props?", "back": "Read-only inputs a parent passes to a child component." },
+      { "front": "What does useState return?", "back": "The current value and a function to update it." },
+      { "front": "When does useEffect run?", "back": "After render, and again whenever its dependencies change." },
+      { "front": "Why do list items need a key?", "back": "So React can tell which items changed, moved or were removed." },
+      { "front": "What is useReducer for?", "back": "Managing complex state with a reducer function and dispatched actions." },
+      { "front": "What does <Outlet /> do?", "back": "Renders the matching child route inside a parent route." }
+    ]
+  },
+  {
+    "title": "World Capitals",
+    "description": "Capital cities from around the world.",
+    "cards": [
+      { "front": "France", "back": "Paris" },
+      { "front": "Japan", "back": "Tokyo" },
+      { "front": "Australia", "back": "Canberra" },
+      { "front": "Canada", "back": "Ottawa" },
+      { "front": "Brazil", "back": "Brasília" },
+      { "front": "Egypt", "back": "Cairo" },
+      { "front": "Romania", "back": "Bucharest" },
+      { "front": "Kenya", "back": "Nairobi" }
+    ]
+  }
+]
