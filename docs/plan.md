@@ -135,13 +135,11 @@ Back on the decks page, searching for "W" and the deck now showing its last scor
 
 ![Search and last score](screenshots/desktop-search-and-score.png)
 
-### Plan vs result
+Must-have features: everything in the must-have list works. 
+I can create, edit, delete and search decks and cards, study a deck with reveal and rating, see the summary, import the starter decks, and everything is saved in localStorage. 
+The not-found page and the empty and error states are there too. The only thing I dropped was the loading state, because the data loads instantly.
 
-Must-have features: everything in the must-have list works. I can create, edit, delete and search decks and cards, study a deck with reveal and rating, see the summary, import the starter decks, and everything is saved in localStorage. The not-found page and the empty and error states are there too. The only thing I dropped was the loading state, because the data loads instantly (see section 11).
-
-Recent scores: the last 10 sessions of each deck are saved, but the app only shows the latest one (on the summary page and as "Last score" on the deck card). I did not build a list or chart of the older scores.
-
-Optional features: I did not do any of them (dark mode, export, shuffle). They were optional and I preferred to finish the main parts properly.
+Recent scores: the last 10 sessions of each deck are saved, but the app only shows the latest one (on the summary page and as "Last score" on the deck card).
 
 Routes and structure: the routes, pages, components, reducers and hooks ended up very close to the plan. The deck page works as a parent route with the cards, study and summary pages inside it.
 
